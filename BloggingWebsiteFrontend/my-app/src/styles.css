@@ -1,0 +1,232 @@
+/* ===============================
+   GLOBAL STYLES
+================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+  color: #222;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===============================
+   NAVBAR
+================================== */
+.navbar {
+  width: 100%;
+  padding: 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* ===============================
+   HERO SECTION
+================================== */
+.hero {
+  width: 100%;
+  padding: 70px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #6c63ff, #3f3dff);
+  color: #fff;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* ===============================
+   SEARCH BAR
+================================== */
+.search-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* ===============================
+   TAG FILTER
+================================== */
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tag-btn {
+  padding: 7px 12px;
+  border: 1px solid #6c63ff;
+  background: #fff;
+  color: #6c63ff;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tag-btn:hover {
+  background: #6c63ff;
+  color: white;
+}
+
+/* ===============================
+   POST CARD
+================================== */
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+.post-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.post-card h2 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.post-card p {
+  font-size: 16px;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+/* Button */
+.btn {
+  padding: 10px 18px;
+  font-size: 15px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #4b46d4;
+}
+
+/* ===============================
+   PAGINATION
+================================== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.pagination button {
+  padding: 8px 15px;
+  border: none;
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 18px;
+}
+
+/* ===============================
+   POST DETAILS PAGE
+================================== */
+.post-details h1 {
+  margin-bottom: 20px;
+}
+
+.post-details img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.post-details article {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+/* ===============================
+   FOOTER
+================================== */
+.footer {
+  width: 100%;
+  padding: 18px;
+  background: #ffffff;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  margin-top: 40px;
+  color: #555;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .post-card h2 {
+    font-size: 20px;
+  }
+
+  .post-details article {
+    font-size: 16px;
+  }
+}
